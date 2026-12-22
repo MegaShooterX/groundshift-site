@@ -65,7 +65,6 @@ nav.main a:hover{color:var(--amber);text-decoration:none}
 .mech:nth-of-type(even) .media{order:2}
 .media{position:relative;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#000;aspect-ratio:16/9;box-shadow:0 24px 60px rgba(0,0,0,.45)}
 .media video,.media img{width:100%;height:100%;object-fit:cover}
-.media .tag{position:absolute;left:12px;top:12px;background:rgba(0,0,0,.65);color:var(--amber);font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;border-radius:4px}
 .mech ul{padding-left:1.1em;color:#d3d0c7}
 .mech li{margin:.3em 0}
 @media(max-width:860px){.mech{grid-template-columns:minmax(0,1fr);gap:20px}.mech:nth-of-type(even) .media{order:0}}
@@ -196,3 +195,18 @@ footer a:hover{color:var(--amber)}
 .fleet .unit .tx{min-width:0}
 
 .fansh{margin:22px 0 0;color:var(--dim);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase}
+
+/* ---- v3: logotipo, mecânicas conhecidas ---- */
+.brand img{display:block;height:36px;width:auto}
+.herologo{display:block;width:min(520px,82%);height:auto;margin:0 0 18px -10px;filter:drop-shadow(0 8px 26px rgba(0,0,0,.55))}
+.know{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:16px;margin-top:36px}
+.know .card{padding:22px}
+.know .card .ic{width:46px;height:46px;margin-bottom:12px}
+.know .card .ic .i{width:24px;height:24px}
+.genre{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:var(--amber);margin-bottom:6px}
+.know .card h3{font-size:1.12rem}
+.jump{display:flex;flex-wrap:wrap;gap:9px;margin:26px 0 0}
+.jump .chip{text-decoration:none;transition:border-color .15s,color .15s}
+.jump .chip:hover,.jump .chip:focus-visible{border-color:var(--amber);color:#fff}
+.mech{scroll-margin-top:84px}
+@media(max-width:700px){.jump{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}.jump::-webkit-scrollbar{display:none}.jump .chip{flex:0 0 auto}}
